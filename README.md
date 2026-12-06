@@ -135,3 +135,7 @@ src/
 2. Aplicar migraciones: `npx supabase db push` (el seed NO se aplica en producción)
 3. Vercel: importar el repo y definir `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` y `SUPABASE_SERVICE_ROLE_KEY`
 4. En Supabase > Authentication > URL Configuration, poner el dominio de Vercel como Site URL
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, copiar y modificar el código libremente, siempre que mantengas el aviso de licencia.
